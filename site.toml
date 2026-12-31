@@ -102,12 +102,13 @@ notice = "Documentation & template skeleton released under {license}."
 [theme]
 name = "qianmo"                # Built-in: "qianmo" (default) | "cactus"
 # color_mode = "auto"          # "auto" | "light" | "dark"
-# prose_font = "mono"          # "mono" | "sans" | "serif" (config-only, no switcher)
+# prose_font = "sans"          # "sans" | "serif" | "mono" (config-only, no switcher)
 # margin_notes = true          # Tufted right-margin footnotes & captions on wide screens
 
 [theme.fonts]
-# Load Maple Mono NF CN as on-demand unicode-range WOFF2 subsets.
+# Load LXGW WenKai Screen (prose/UI) and Maple Mono NF CN (code/meta), both SIL OFL-1.1.
 webfont_css = [
+    "https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/lxgwwenkaiscreen.css",
     "https://fontsapi.zeoseven.com/442/main/result.css",
 ]
 # Optional stacks: ui, prose, mono, sans, serif, math

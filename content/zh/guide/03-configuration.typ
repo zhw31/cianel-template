@@ -89,7 +89,7 @@ Cianel 所有配置都集中在站点根目录的 **`site.toml`** 中，无任�
   table.header([键名], [默认值], [说明]),
   [`name`], [`"qianmo"`], [内置 `"qianmo"` 或 `"cactus"`，或本地 `./themes/<name>/`],
   [`color_mode`], [`"auto"`], [`"auto"`（跟随系统） \| `"light"` \| `"dark"`],
-  [`prose_font`], [`"mono"`], [`"mono"` \| `"sans"` \| `"serif"`（无页面内手动切换条）],
+  [`prose_font`], [`"sans"`], [`"sans"` \| `"serif"` \| `"mono"`（无页面内手动切换条）],
   [`margin_notes`], [`true`], [宽屏启用 Tufted 右侧边注与图注/表注],
   [`override_css`], [`"themes/override/override.css"`], [Level 1b CSS 覆写文件],
   [`override_templates`], [`"themes/override/templates"`], [Level 2 Jinja2 模板覆写目录],

@@ -88,7 +88,7 @@ Run `uv run cianel doctor` to inspect the active `site_url` and feed toggles.
   table.header([Key], [Default], [Description]),
   [`name`], [`"qianmo"`], [Built-in `"qianmo"` or `"cactus"`, or local `./themes/<name>/`],
   [`color_mode`], [`"auto"`], [`"auto"` (OS preference) \| `"light"` \| `"dark"`],
-  [`prose_font`], [`"mono"`], [`"mono"` \| `"sans"` \| `"serif"` (no in-page switcher)],
+  [`prose_font`], [`"sans"`], [`"sans"` \| `"serif"` \| `"mono"` (no in-page switcher)],
   [`margin_notes`], [`true`], [Tufted right-margin footnotes & captions on wide screens],
   [`override_css`], [`"themes/override/override.css"`], [Level 1b CSS override file],
   [`override_templates`], [`"themes/override/templates"`], [Level 2 Jinja2 overlay directory],
