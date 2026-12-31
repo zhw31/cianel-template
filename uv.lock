@@ -18,7 +18,7 @@ wheels = [
 [[package]]
 name = "cianel"
 version = "0.1.0"
-source = { git = "https://github.com/zhw31/cianel.git?branch=main#8736c138ed7158092081a22e6bdcddeb4f3990b3" }
+source = { git = "https://github.com/zhw31/cianel.git?branch=main#ab023a62dfc9f3d65b62a5748cdd98b280c71245" }
 dependencies = [
     { name = "jinja2" },
     { name = "watchfiles" },
