@@ -45,6 +45,7 @@ Cianel owes much to the people behind these projects. Thank you for sharing your
 - #link("https://github.com/typst/typst")[*Typst*] — for reimagining modern typesetting with native speed, expressive scripting, and evolving HTML/MathML support that makes technical prose and mathematics a joy to write.
 - #link("https://github.com/chrismwilliams/astro-theme-cactus")[*Astro Theme Cactus*] — for showing how calm and enduring a minimalist personal site can be, inspiring the restrained layout skeleton and 7-variable OKLCH palette interface behind `cactus` and `qianmo`.
 - #link("https://github.com/Yousa-Mirage/Tufted-Blog-Template")[*Tufted-Blog-Template*] — for its lightweight Python and Typst workflow, Tufte-style margin notes, and thoughtful approach to keeping templates up to date.
+- #link("https://github.com/lxgw/LxgwWenKai")[*LXGW WenKai (`霞鹜文楷`)*] (SIL OFL-1.1) — for the warm, open-source Chinese–English reading typeface used in UI and prose.
 - #link("https://github.com/subframe7536/maple-font")[*Maple Font (`Maple Mono NF CN`)*] — for making code and mixed Chinese–English text a pleasure to read.
 - #link("https://github.com/touying-typ/touying")[*Touying*] — for nurturing Typst's presentation ecosystem and exploring interactive web slides.
 - #link("https://doi.org/10.1145/3411764.3445648")[*ScholarPhi*] (Head et al., CHI 2021) and #link("https://www.alphaxiv.org/")[*alphaXiv*] — for inspiring Qianmo's reference previews, which let readers follow a citation without losing their place.
