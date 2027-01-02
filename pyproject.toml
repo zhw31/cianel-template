@@ -10,7 +10,7 @@ dependencies = [
 [tool.uv]
 package = false
 
-# The engine is bundled locally under ./engine (zero external Git dependency).
+# The engine is referenced via the ./engine Git submodule (https://github.com/zhw31/cianel).
 # Sync upstream updates anytime via Actions -> Update (mode: engine | full).
 [tool.uv.sources]
 cianel = { path = "engine", editable = true }
