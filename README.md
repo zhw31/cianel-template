@@ -57,7 +57,7 @@ Every chapter is written in native Typst (`.typ`) and serves simultaneously as d
    Remove `draft: true` from the generated file when you are ready to publish it.
 3. Edit [site.toml](./site.toml) (`title`, `bio`, `logo`, `handle`, `[[nav]]`, `[license]`, `[feeds]`), enable **GitHub Actions** under **Settings → Pages**, and push to `main`.
 
-> **Note:** For standalone GitHub Actions deployment, switch `[tool.uv.sources]` in [pyproject.toml](./pyproject.toml) from the local editable path to `cianel = { git = "https://github.com/zhw31/cianel.git", tag = "v0.1.0" }` and run `uv lock`.
+> **Note:** The Cianel engine is bundled directly under [`./engine`](./engine) with zero external Git dependencies. To pull upstream engine or template updates later, run **Actions → Update** (`mode: engine` or `full`) to open a PR automatically.
 
 ## Local Workflow
 
@@ -75,7 +75,8 @@ uv run cianel build --profile  # Production build into _site/ (public pages + op
 
 ```text
 .
-├── pyproject.toml                 # Declares dependency on cianel only
+├── pyproject.toml                 # Configures local editable dependency on ./engine
+├── engine/                        # Bundled Cianel engine subpackage (no external Git dep)
 ├── site.toml                      # All-in-one config: profile, logo/handle, feeds, theme, plugins
 ├── .cianelignore                  # Ignore private or scratch directories
 ├── themes/override/override.css   # Reskin all 7 OKLCH tokens with zero merge conflicts

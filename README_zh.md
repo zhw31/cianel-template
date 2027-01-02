@@ -57,7 +57,7 @@
    准备发布时，移除新文件中的 `draft: true` 即可。
 3. 编辑 [site.toml](./site.toml)（`title`、`bio`、`logo`、`handle`、`[[nav]]`、`[license]`、`[feeds]`），在 **Settings → Pages** 中选择 **GitHub Actions**，推送至 `main` 即可自动上线。
 
-> **提示**：独立在 GitHub Actions 部署前，请将 [pyproject.toml](./pyproject.toml) 中 `[tool.uv.sources]` 切换为 `cianel = { git = "https://github.com/zhw31/cianel.git", tag = "v0.1.0" }` 并重新运行 `uv lock`。
+> **提示**：Cianel 引擎已直接内置于 [`./engine`](./engine) 目录，不依赖外部 Git 仓库。后续需要同步上游引擎或模板骨架时，在 **Actions → Update** 中选择 `engine` 或 `full` 模式即可自动提交更新 PR。
 
 ## 本地常用命令
 
